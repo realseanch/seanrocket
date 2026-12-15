@@ -63,7 +63,7 @@ RULE-SET,https://raw.githubusercontent.com/realseanch/seanrocket/refs/heads/main
 RULE-SET,https://raw.githubusercontent.com/realseanch/seanrocket/refs/heads/main/list/N26.list, 🇩🇪 德国节点, update-interval = 86400
 
 # >> Netflix 走甲骨文节点
-RULE-SET,https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Netflix.list, ORACLE
+RULE-SET,https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Netflix.list, ORACLE, update-interval = 86400
 
 # >> Gmail IMAP 走美国节点（如需开启去掉下一行前缀 #）
 # DOMAIN-SUFFIX,imap.gmail.com, ORACLE
