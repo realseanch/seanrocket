@@ -38,6 +38,9 @@ always-reject-url-rewrite = false
 🇩🇪 德国节点 = url-test, url = http://www.gstatic.com/generate_204, interval = 600, tolerance = 50, policy-regex-filter = (🇩🇪)|(德)|(Germany)|(DE)
 🇺🇳 小众节点 = url-test, url = http://www.gstatic.com/generate_204, interval = 600, tolerance = 50, policy-regex-filter = (喀麦隆)|(冰岛)|(土耳其)|(阿根廷)
 
+# > Netflix 专用（只走甲骨文节点，完整片库）
+🎬 Netflix = url-test, url = http://www.gstatic.com/generate_204, interval = 600, tolerance = 50, policy-regex-filter = ORACLE
+
 [Rule]
 # ================= 1. 局域网直连 =================
 RULE-SET,https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/LocalAreaNetwork.list, 🎯 全球直连, update-interval = 86400
@@ -59,6 +62,9 @@ RULE-SET,https://raw.githubusercontent.com/realseanch/seanrocket/refs/heads/main
 
 # >> N26 走德国节点
 RULE-SET,https://raw.githubusercontent.com/realseanch/seanrocket/refs/heads/main/list/N26.list, 🇩🇪 德国节点, update-interval = 86400
+
+# >> Netflix 走甲骨文节点（完整片库；其他美国节点会被 Netflix 标记为代理，只剩自制剧）
+RULE-SET,https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Netflix.list, 🎬 Netflix, update-interval = 86400
 
 # >> Gmail IMAP 走美国节点（如需开启去掉下一行前缀 #）
 # DOMAIN-SUFFIX,imap.gmail.com, 🇺🇸 美国节点, update-interval = 86400
