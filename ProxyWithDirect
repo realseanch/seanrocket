@@ -37,6 +37,8 @@ always-reject-url-rewrite = false
 🇲🇾 马来节点 = url-test, url = http://www.gstatic.com/generate_204, interval = 600, tolerance = 50, policy-regex-filter = (🇲🇾)|(马)|(Malaysia)|(MA)
 🇩🇪 德国节点 = url-test, url = http://www.gstatic.com/generate_204, interval = 600, tolerance = 50, policy-regex-filter = (🇩🇪)|(德)|(Germany)|(DE)
 🇺🇳 小众节点 = url-test, url = http://www.gstatic.com/generate_204, interval = 600, tolerance = 50, policy-regex-filter = (喀麦隆)|(冰岛)|(土耳其)|(阿根廷)
+GoogleHK = select, policy-regex-filter = GoogleHK
+HOMEWG = select, policy-regex-filter = HOMEWG|HomeWG
 
 [Rule]
 # ================= 1. 局域网直连 =================
@@ -55,7 +57,7 @@ RULE-SET,https://raw.githubusercontent.com/multsean/seanrocket/refs/heads/main/l
 RULE-SET,https://raw.githubusercontent.com/realseanch/seanrocket/refs/heads/main/list/Crypto.list, 🇼🇸 台湾节点, update-interval = 86400
 
 # >> 香港银行走香港节点
-RULE-SET,https://raw.githubusercontent.com/realseanch/seanrocket/refs/heads/main/list/HKbank.list, 🇭🇰 香港节点, update-interval = 86400
+RULE-SET,https://raw.githubusercontent.com/realseanch/seanrocket/refs/heads/main/list/HKbank.list, GoogleHK, update-interval = 86400
 
 # >> N26 走德国节点
 RULE-SET,https://raw.githubusercontent.com/realseanch/seanrocket/refs/heads/main/list/N26.list, 🇩🇪 德国节点, update-interval = 86400
